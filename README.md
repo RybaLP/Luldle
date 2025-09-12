@@ -1,69 +1,52 @@
-# React + TypeScript + Vite
+# Luldle 🎮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+League of Legends is one of my favorite games, and when the fan community created **Loldle**, I was thrilled. However, I quickly became frustrated when I realized I could only guess **once per day**. Waiting until the next day was simply unacceptable.  
+That’s why I decided to build my own version – with my own rules.  
 
-Currently, two official plugins are available:
+This app allows **unlimited guesses**, removing that frustration. In the future, I plan to add a **multiplayer mode** so players can compete against each other. This project is my tribute to the community, and I hope it will continue to grow.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Back-End Layer
+The front-end fetches data from a server built with Java and the Spring Boot framework. The server handles the API, 
+[https://github.com/RybaLP/Luldle-Server/](https://github.com/RybaLP/Luldle-Server)  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Key Technologies
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Language:** TypeScript  
+- **Framework:** React.js  
+- **State Management:** Context API  
+- **Styling:** Tailwind CSS  
+- **Testing:** Jest  
+- **Dependency Management:** npm  
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🌍 Deployment
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The project is statically deployed on **GitHub Pages**.  
+The backend is deployed on **Neon**.  
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+🔗 **Live Demo:** [https://luldle.onrender.com/](https://luldle.onrender.com/)  
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 💻 Running Locally
+
+To run the app locally, make sure you have **Node.js** and **npm** installed.  
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/RybaLP/Luldle-Frontend.git
+   cd Luldle-Frontend
+---
+   
+2. **Install dependencies:**
+   ```bash
+   npm install
+---
+
+3. **Start the development server::**
+   ```bash
+   npm start
+---
